@@ -229,7 +229,7 @@
     @keyframes h51_5{0%,91.698%{opacity:1;fill:#006d32;transform:scale(1)}91.876%{opacity:1;fill:#ffffff;transform:scale(1.4)}92.468%,99.2%{opacity:0;fill:#ffffff;transform:scale(.2)}100%{opacity:1;fill:#006d32;transform:scale(1)}}
     @keyframes h51_6{0%,91.182%{opacity:1;fill:#0e4429;transform:scale(1)}91.36%{opacity:1;fill:#ffffff;transform:scale(1.4)}91.952%,99.2%{opacity:0;fill:#ffffff;transform:scale(.2)}100%{opacity:1;fill:#0e4429;transform:scale(1)}}
     @keyframes h52_0{0%,95.256%{opacity:1;fill:#0e4429;transform:scale(1)}95.434%{opacity:1;fill:#ffffff;transform:scale(1.4)}96.027%,99.2%{opacity:0;fill:#ffffff;transform:scale(.2)}100%{opacity:1;fill:#0e4429;transform:scale(1)}}
-    @keyframes h52_1{0%,94.74%{opacity:1;fill:#0e4429;transform:scale(1)}94.918%{opacity:1;fill:#ffffff;transform:scale(1.4)}95.511%,99.2%{opacity:0;fill:#ffffff;transform:scale(.2)}100%{opacity:1;fill:#0e4429;transform:scale(1)}}
+    @keyframes h52_1{0%,94.74%{opacity:1;fill:#006d32;transform:scale(1)}94.918%{opacity:1;fill:#ffffff;transform:scale(1.4)}95.511%,99.2%{opacity:0;fill:#ffffff;transform:scale(.2)}100%{opacity:1;fill:#006d32;transform:scale(1)}}
     @keyframes b11_6{0%,3.32%{opacity:0;transform:translateY(0)}3.364%{opacity:1}3.467%{opacity:1}3.511%,100%{opacity:0;transform:translateY(-22px)}}
     @keyframes b11_5{0%,3.705%{opacity:0;transform:translateY(0)}3.749%{opacity:1}3.983%{opacity:1}4.027%,100%{opacity:0;transform:translateY(-37px)}}
     @keyframes b13_1{0%,4.505%{opacity:0;transform:translateY(0)}4.549%{opacity:1}5.306%{opacity:1}5.351%,100%{opacity:0;transform:translateY(-97px)}}
@@ -815,7 +815,7 @@
     <rect class="cell hit h51_5" x="765" y="75" width="12" height="12" rx="3" fill="#006d32"/>
     <rect class="cell hit h51_6" x="765" y="90" width="12" height="12" rx="3" fill="#0e4429"/>
     <rect class="cell hit h52_0" x="780" y="0" width="12" height="12" rx="3" fill="#0e4429"/>
-    <rect class="cell hit h52_1" x="780" y="15" width="12" height="12" rx="3" fill="#0e4429"/>
+    <rect class="cell hit h52_1" x="780" y="15" width="12" height="12" rx="3" fill="#006d32"/>
     <rect class="cell" x="780" y="30" width="12" height="12" rx="3" fill="#161b22"/>
     <rect class="cell" x="780" y="45" width="12" height="12" rx="3" fill="#161b22"/>
     <rect class="cell" x="780" y="60" width="12" height="12" rx="3" fill="#161b22"/>
